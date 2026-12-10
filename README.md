@@ -1,3 +1,15 @@
+<div align="center">
+
+<img src="assets/cyber-guardian.svg" width="100%" alt="Little Cyber Guardian robot and smart home"/>
+
+![Network](https://img.shields.io/badge/Network-Home_Lab-B7B0F0?style=for-the-badge&labelColor=23243D) ![Wireshark](https://img.shields.io/badge/Tool-Wireshark-91E4F5?style=for-the-badge&logo=wireshark&labelColor=23243D)
+
+[🏠 Overview](#overview) · [📡 Router](#task-1-home-router-configuration-analysis) · [🔐 Connectivity](#task-2-ssh-connectivity-exploration) · [🔎 Traffic](#task-3-network-monitoring-with-wireshark) · [📂 Files](#files)
+
+</div>
+
+---
+
 # Home Network Security Assessment
 
 A hands-on network security operations exercise performed on a real home
@@ -8,12 +20,16 @@ and live traffic analysis with Wireshark.
 
 ## Overview
 
+> 🤖 **Guardian mission:** Explore the security of a real home network.
+
 This project applies network security operations concepts to a real,
 live environment (a home network) rather than a simulated lab. Sensitive
 identifying details (network name, public IP address, device MAC
 addresses) have been blurred in the screenshots for privacy.
 
 ## Task 1: Home Router Configuration Analysis
+
+![Mission 01](https://img.shields.io/badge/MISSION_01-Router_Review-B7B0F0?style=for-the-badge&labelColor=23243D)
 
 Reviewed the router's admin panel to assess its security posture:
 
@@ -29,6 +45,8 @@ Reviewed the router's admin panel to assess its security posture:
   active devices on the network.
 
 ## Task 2: SSH Connectivity Exploration
+
+![Mission 02](https://img.shields.io/badge/MISSION_02-Connectivity-91E4F5?style=for-the-badge&labelColor=23243D)
 
 Attempted to connect to the router via SSH from PowerShell:
 
@@ -46,6 +64,8 @@ ssh admin@<router-ip>
   accepted.
 
 ## Task 3: Network Monitoring with Wireshark
+
+![Mission 03](https://img.shields.io/badge/MISSION_03-Traffic_Analysis-B7B0F0?style=for-the-badge&labelColor=23243D)
 
 Captured live traffic on the Wi-Fi interface to observe real network
 communication:
